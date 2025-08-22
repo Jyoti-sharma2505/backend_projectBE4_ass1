@@ -5,6 +5,10 @@ const express = require("express");
 const app = express();
 app.use(express.json());
 
+const cors=require("cors");
+app.use(cors());
+
+
 
 async function createNewBook(bookData) {
     try {
